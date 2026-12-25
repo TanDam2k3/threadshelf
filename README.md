@@ -9,8 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://chromewebstore.google.com/detail/ccfdclcpnechkaflcbddpendhjfckcng"><strong>Install on Chrome Web Store (Chrome, Brave, Arc, Opera)</strong></a> ·
+  <a href="https://chromewebstore.google.com/detail/ccfdclcpnechkaflcbddpendhjfckcng"><strong>Install on Chrome Web Store</strong></a> ·
   <a href="https://microsoftedge.microsoft.com/addons/detail/alepdangghlfcanogmgdojolaklmlkmc"><strong>Install on Microsoft Edge</strong></a> ·
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/threadshelf/"><strong>Install on Mozilla Firefox</strong></a> ·
   <a href="https://threadshelf.pages.dev/"><strong>Website &amp; Guides</strong></a> ·
   <a href="https://youtu.be/kdPkAypVR9U"><strong>Watch 28s Demo</strong></a>
 </p>
@@ -112,7 +113,7 @@ Full Privacy Policy: [https://threadshelf.pages.dev/privacy.html](https://thread
 
 - **Google Chrome, Brave, Arc, Opera, Vivaldi:** [Chrome Web Store (Live · v1.2.0 · 8 Languages)](https://chromewebstore.google.com/detail/ccfdclcpnechkaflcbddpendhjfckcng)
 - **Microsoft Edge:** [Edge Add-ons (Live · v1.2.0 · 8 Languages)](https://microsoftedge.microsoft.com/addons/detail/alepdangghlfcanogmgdojolaklmlkmc)
-- **Mozilla Firefox:** Submitted to Mozilla AMO (currently awaiting initial review)
+- **Mozilla Firefox:** [Firefox Add-ons (AMO — Live!)](https://addons.mozilla.org/en-US/firefox/addon/threadshelf/)
 
 ## Support & Bug Reports
 
